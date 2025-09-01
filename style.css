@@ -1,0 +1,23 @@
+.GGG{
+    background-color: crimson;
+    margin: 50px;
+    padding: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 28px;
+}
+
+img{
+    height: 350px;
+}
+
+.gamer{
+    background-color: darkgray;
+    display: flex;
+}
+
+button{
+    color: aliceblue;
+    background-color: rgb(14, 0, 139);
+}
+.btn{ 
+}
